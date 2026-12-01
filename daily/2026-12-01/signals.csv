@@ -1,0 +1,18 @@
+run_id,ts,action,direction,reason,price,stop_price,sl_points,tp_points
+29,2026-12-01T16:15:29.671303+00:00,enter,LONG,reclaimed red candle open (11:10),27481.0,27454.75,26.25,39.5
+29,2026-12-01T16:25:28.689274+00:00,enter,LONG,reclaimed red candle open (11:20),27427.75,27404.0,23.75,35.5
+29,2026-12-01T16:30:00+00:00,skip,SHORT,stop 60.25 pts outside 4-60,27418.0,27478.25,60.25,
+29,2026-12-01T16:35:29.936504+00:00,enter,SHORT,reclaimed green candle open (11:30),27461.5,27474.25,12.75,19.0
+29,2026-12-01T16:40:00+00:00,skip,LONG,stop 92.00 pts outside 4-60,27472.25,27380.25,92.0,
+29,2026-12-01T16:45:18.380402+00:00,enter,SHORT,reclaimed green candle open (11:40),27426.5,27461.25,34.75,52.0
+29,2026-12-01T16:50:00+00:00,skip,SHORT,stop 68.25 pts outside 4-60,27428.75,27497.0,68.25,
+29,2026-12-01T16:56:00.354832+00:00,enter,SHORT,reclaimed green candle open (11:50),27486.25,27507.25,21.0,31.5
+29,2026-12-01T17:00:00+00:00,skip,LONG,stop 70.50 pts outside 4-60,27504.25,27433.75,70.5,
+29,2026-12-01T17:06:10.681305+00:00,enter,SHORT,reclaimed green candle open (12:00),27442.0,27462.0,20.0,30.0
+29,2026-12-01T17:20:25.267569+00:00,enter,SHORT,reclaimed green candle open (12:15),27416.25,27451.5,35.25,53.0
+29,2026-12-01T17:33:34.738417+00:00,enter,SHORT,reclaimed green candle open (12:25),27441.5,27476.25,34.75,52.0
+29,2026-12-01T17:59:01.476063+00:00,enter,SHORT,reclaimed green candle open (12:50),27481.5,27515.25,33.75,50.5
+29,2026-12-01T18:55:08.327738+00:00,enter,LONG,reclaimed red candle open (13:50),27506.25,27484.25,22.0,33.0
+29,2026-12-01T19:15:45.654136+00:00,enter,LONG,reclaimed red candle open (14:10),27517.0,27507.5,9.5,14.25
+29,2026-12-01T19:30:26.012440+00:00,enter,LONG,reclaimed red candle open (14:25),27543.0,27523.5,19.5,29.25
+29,2026-12-01T19:57:55.273504+00:00,enter,SHORT,reclaimed green candle open (14:50),27563.5,27588.0,24.5,36.75
