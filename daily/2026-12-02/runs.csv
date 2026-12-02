@@ -1,0 +1,2 @@
+id,strategy,version,started_at,ended_at,end_reason
+30,reclaim,2.0,2026-12-02T14:31:04.706391+00:00,2026-12-02T20:51:00.019245+00:00,session end
