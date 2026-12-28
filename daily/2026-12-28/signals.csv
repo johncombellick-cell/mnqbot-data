@@ -1,0 +1,20 @@
+run_id,ts,action,direction,reason,price,stop_price,sl_points,tp_points
+46,2026-12-28T14:35:00+00:00,skip,LONG,stop 76.00 pts outside 4-60,28085.0,28009.0,76.0,
+46,2026-12-28T14:40:00+00:00,skip,LONG,stop 90.75 pts outside 4-60,28068.25,27977.5,90.75,
+46,2026-12-28T14:45:00+00:00,skip,LONG,stop 65.50 pts outside 4-60,27983.75,27918.25,65.5,
+46,2026-12-28T14:55:00+00:00,skip,SHORT,stop 62.50 pts outside 4-60,27981.75,28044.25,62.5,
+46,2026-12-28T15:00:11.081861+00:00,enter,LONG,reclaimed red candle open (09:55),28030.5,27997.25,33.25,50.0
+46,2026-12-28T15:15:00+00:00,skip,SHORT,stop 75.50 pts outside 4-60,28048.5,28124.0,75.5,
+46,2026-12-28T15:32:59.089112+00:00,enter,SHORT,reclaimed green candle open (10:25),28065.75,28094.25,28.5,42.75
+46,2026-12-28T15:56:19.372563+00:00,enter,SHORT,reclaimed green candle open (10:45),28017.5,28046.5,29.0,43.5
+46,2026-12-28T16:43:57.209345+00:00,enter,LONG,reclaimed red candle open (11:35),28050.25,28029.0,21.25,32.0
+46,2026-12-28T16:55:47.202590+00:00,enter,LONG,reclaimed red candle open (11:50),28080.25,28068.0,12.25,18.5
+46,2026-12-28T17:02:15.602267+00:00,enter,SHORT,reclaimed green candle open (11:55),28073.5,28100.25,26.75,40.0
+47,2026-12-28T17:35:42.350322+00:00,enter,LONG,reclaimed red candle open (12:30),28065.5,28055.75,9.75,14.5
+47,2026-12-28T17:51:25.867873+00:00,enter,SHORT,reclaimed green candle open (12:45),28054.25,28069.5,15.25,23.0
+47,2026-12-28T18:11:37.692275+00:00,enter,SHORT,reclaimed green candle open (13:05),28059.0,28070.5,11.5,17.25
+47,2026-12-28T18:40:23.427525+00:00,enter,SHORT,reclaimed green candle open (13:35),28132.5,28151.25,18.75,28.0
+47,2026-12-28T18:50:46.261993+00:00,enter,SHORT,reclaimed green candle open (13:40),28137.25,28159.0,21.75,32.5
+47,2026-12-28T19:30:36.319182+00:00,enter,SHORT,reclaimed green candle open (14:20),28155.75,28174.25,18.5,27.75
+47,2026-12-28T19:44:29.690409+00:00,enter,SHORT,reclaimed green candle open (14:35),28166.5,28178.75,12.25,18.5
+47,2026-12-28T20:00:52.869260+00:00,enter,LONG,reclaimed red candle open (14:55),28147.25,28136.0,11.25,17.0
