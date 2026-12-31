@@ -1,0 +1,21 @@
+run_id,ts,action,direction,reason,price,stop_price,sl_points,tp_points
+50,2026-12-31T14:35:00+00:00,skip,LONG,stop 83.00 pts outside 4-60,27735.25,27652.25,83.0,
+50,2026-12-31T14:46:21.148281+00:00,enter,LONG,reclaimed red candle open (09:40),27618.5,27584.5,34.0,51.0
+50,2026-12-31T14:55:36.946988+00:00,enter,SHORT,reclaimed green candle open (09:50),27605.5,27638.0,32.5,48.75
+50,2026-12-31T15:00:00+00:00,skip,SHORT,stop 80.75 pts outside 4-60,27631.5,27712.25,80.75,
+50,2026-12-31T15:10:05.980863+00:00,enter,SHORT,reclaimed green candle open (10:05),27639.25,27675.75,36.5,54.75
+50,2026-12-31T15:25:00+00:00,skip,LONG,stop 67.50 pts outside 4-60,27602.25,27534.75,67.5,
+50,2026-12-31T15:30:59.827285+00:00,enter,SHORT,reclaimed green candle open (10:25),27539.0,27589.75,50.75,76.0
+50,2026-12-31T15:45:37.190140+00:00,enter,SHORT,reclaimed green candle open (10:40),27469.25,27508.75,39.5,59.25
+50,2026-12-31T16:17:02.919679+00:00,enter,LONG,reclaimed red candle open (11:10),27421.25,27396.5,24.75,37.0
+50,2026-12-31T16:21:00.064215+00:00,enter,LONG,reclaimed red candle open (11:15),27409.5,27388.75,20.75,31.0
+50,2026-12-31T16:33:38.023459+00:00,enter,LONG,reclaimed red candle open (11:25),27402.0,27355.75,46.25,69.5
+50,2026-12-31T16:43:01.322361+00:00,enter,LONG,reclaimed red candle open (11:35),27383.0,27349.0,34.0,51.0
+50,2026-12-31T16:57:09.327830+00:00,enter,LONG,reclaimed red candle open (11:50),27369.75,27346.5,23.25,35.0
+50,2026-12-31T17:20:05.845567+00:00,enter,LONG,reclaimed red candle open (12:15),27347.25,27328.5,18.75,28.0
+50,2026-12-31T17:34:12.054936+00:00,enter,SHORT,reclaimed green candle open (12:20),27333.5,27388.75,55.25,83.0
+50,2026-12-31T18:00:00+00:00,skip,SHORT,stop 76.00 pts outside 4-60,27289.75,27365.75,76.0,
+50,2026-12-31T18:35:00+00:00,skip,SHORT,stop 74.50 pts outside 4-60,27333.5,27408.0,74.5,
+50,2026-12-31T18:40:32.808757+00:00,enter,SHORT,reclaimed green candle open (13:35),27386.5,27399.25,12.75,19.0
+50,2026-12-31T18:59:56.764780+00:00,enter,SHORT,reclaimed green candle open (13:50),27348.5,27366.75,18.25,27.5
+50,2026-12-31T19:14:27.719582+00:00,enter,SHORT,reclaimed green candle open (14:05),27383.5,27418.0,34.5,51.75
